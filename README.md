@@ -5,33 +5,39 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Desktop-0078D4">
   <img src="https://img.shields.io/badge/Focus-Lead_Generation-22C55E">
   <img src="https://img.shields.io/badge/CRM-Built--in-22C55E">
+  <img src="https://img.shields.io/badge/AI-Powered-22C55E">
   <img src="https://img.shields.io/badge/Source-Private-gray">
 </p>
 
-Thumbnail Hunter is a proprietary desktop tool designed to help thumbnail designers discover potential YouTube and Twitch clients, evaluate opportunities, organize leads, and prepare outreach faster.
+Thumbnail Hunter is a proprietary application designed to help
+thumbnail designers discover potential clients, evaluate
+opportunities, organize leads and prepare personalized outreach.
 
 ![Thumbnail Hunter Home](images/home.png)
 
 ## Overview
 
-Finding clients manually takes a lot of time: searching channels, checking metrics, reviewing thumbnails, organizing contacts, and preparing messages.
+Finding clients manually requires extensive research,
+channel analysis, thumbnail evaluation, contact organization
+and message preparation.
 
-Thumbnail Hunter brings these steps together into one workflow-oriented interface.
+Thumbnail Hunter brings these steps together into
+a unified client acquisition workflow.
 
 ## Core Features
 
-- Search for YouTube creators by keyword and niche
-- Filter authors by platform, audience size, views, language, and country
+- YouTube creator discovery by keyword and niche
+- Filtering by audience size, views, language and country
 - Built-in CRM for lead management
-- AI-assisted thumbnail analysis
-- Outreach message preparation with multiple contact scenarios
-- Priority scoring for promising leads
-- Support for target niches and custom lead evaluation logic
+- AI-assisted thumbnail design analysis
+- Personalized outreach message preparation
+- Customizable lead priority scoring
+- Target niches and custom evaluation logic
 - Manual lead addition
-- Centralized settings for integrations and sender profile
+- Search result caching
+- Cloud-based CRM data storage
 
 ---
 
@@ -39,79 +45,102 @@ Thumbnail Hunter brings these steps together into one workflow-oriented interfac
 
 ### 01 — Home Dashboard
 
-A lead funnel overview with high-level pipeline statistics and recent activity.
+A centralized lead funnel overview with pipeline
+statistics, priority leads and recent activity.
 
-![Home](images/home.png)
+![Home Dashboard](images/home.png)
 
 ### 02 — Search
 
-Search authors by keywords and niches, then refine results using audience, views, language, country, and platform filters.
+Discover YouTube creators by keywords and niches.
+Refine results using audience size, average views,
+language and country filters.
+
+Twitch creators can be added manually.
 
 ![Search](images/search.png)
 
 ### 03 — CRM
 
-Organize discovered authors into a structured lead pipeline and manage progress through the client acquisition funnel.
+Organize potential clients into a structured lead
+pipeline and track progress throughout the client
+acquisition process.
 
 ![CRM](images/crm.png)
 
 ### 04 — AI Analysis
 
-Upload thumbnail previews, add a video topic, and use AI-assisted analysis to break down design quality and improvement potential.
+Upload thumbnail images, specify the video topic
+and receive AI-assisted design feedback to identify
+potential visual improvements.
+
+Design scores are qualitative estimates, not CTR predictions.
 
 ![AI Analysis](images/ai-analysis.png)
 
 ### 05 — Messages
 
-Prepare outreach drafts for different scenarios such as first contact, preview improvement offer, free test, permanent job proposal, and follow-up reminders.
+Prepare personalized outreach drafts for different
+communication scenarios:
+
+- First contact
+- Thumbnail improvement proposal
+- Free design test
+- Long-term collaboration
+- Follow-up messages
+
+Messages can be customized by format, tone and language.
 
 ![Messages](images/messages.png)
 
-### 06 — Settings
-
-Manage integrations, sender details, lead priority weights, and target niches.
-
-![Settings](images/settings.png)
-
 ---
 
-## Workflow
+## Client Acquisition Workflow
 
-1. Search for creators by niche or keyword
-2. Review channels and filter potential leads
-3. Save promising authors into CRM
-4. Analyze thumbnail quality with AI tools
-5. Prioritize leads based on custom scoring
-6. Prepare outreach messages
-7. Contact leads manually through public channels
-8. Track progress in CRM
+1. Discover relevant YouTube creators
+2. Filter and evaluate potential leads
+3. Save promising creators to CRM
+4. Analyze thumbnail design quality
+5. Prioritize leads using custom scoring
+6. Prepare personalized outreach drafts
+7. Contact creators manually
+8. Track communication and progress in CRM
 
-## Integrations & Tools
+## Technology Stack
 
-| Tool | Purpose |
+| Technology | Purpose |
 |---|---|
-| YouTube Data API | Channel search and statistics |
-| Supabase | Data storage and CRM persistence |
-| Google Gemini | Thumbnail analysis and message assistance |
-| Desktop UI | Unified workflow and lead management |
+| YouTube Data API | Creator discovery and channel statistics |
+| Supabase | Authentication, database and CRM storage |
+| Google Gemini | Thumbnail analysis and message generation |
+| AI-assisted development | Application development and automation |
 
 ## My Contribution
 
-- Product idea and workflow design
+- Product concept and strategy
 - UI/UX design
-- AI-assisted development
-- CRM logic and lead pipeline structure
-- Search and filtering system
+- AI-assisted software development
+- CRM architecture and lead pipeline design
+- Search and filtering logic
+- Lead prioritization system
 - Outreach workflow design
-- Testing and iteration
+- Testing and iterative improvements
 
-## Privacy & Availability
+## Privacy & Data Handling
 
-This repository is a professional showcase of the project.
+Thumbnail Hunter does not automatically send outreach
+messages. All messages are reviewed and sent manually
+by the user.
 
-The application and source code are proprietary and are not publicly distributed.
+Personal account details and confidential workspace
+information are excluded from public screenshots.
 
-Sensitive account details, personal sender data, and private workspace information should be hidden in public screenshots.
+## Project Availability
+
+This repository serves as a professional project showcase.
+
+The application and source code are proprietary
+and are not publicly distributed.
 
 ---
 
